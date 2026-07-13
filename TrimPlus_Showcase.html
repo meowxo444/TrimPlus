@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trim+ Showcase</title>
+<style>
+  :root{--bg:#071014;--card:#0d1b21;--cyan:#64e8ff;--mint:#9cffd0;--text:#eefcff;--muted:#95aab2;--line:rgba(255,255,255,.12)}
+  *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#123944,transparent 38%),radial-gradient(circle at 80% 10%,#2b215a,transparent 35%),var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)}
+  main{max-width:1100px;margin:0 auto;padding:44px 20px 70px}.hero{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:center}.pill{display:inline-flex;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:var(--mint);background:rgba(255,255,255,.05);font-size:13px}.h1{font-size:76px;line-height:.9;margin:18px 0 12px;letter-spacing:-5px}.lead{color:var(--muted);font-size:20px;line-height:1.55;max-width:690px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.card{background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 20px 70px rgba(0,0,0,.25)}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);line-height:1.5}.phone{height:720px;border-radius:54px;padding:16px;background:#05080a;border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 120px rgba(0,0,0,.55),inset 0 0 0 9px #111}.screen{height:100%;border-radius:40px;background:linear-gradient(#15313b,#071014 62%);position:relative;overflow:hidden;padding:22px}.island{width:112px;height:34px;border-radius:99px;background:#000;margin:0 auto 20px}.app{border-radius:28px;background:rgba(255,255,255,.08);border:1px solid var(--line);padding:18px;margin-top:18px}.row{height:14px;border-radius:8px;background:rgba(255,255,255,.16);margin:10px 0}.row.w{width:70%}.keyboard{position:absolute;left:0;right:0;bottom:0;padding:12px 10px 26px;background:rgba(235,245,247,.94);border-radius:28px 28px 0 0}.keys{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}.key{height:30px;border-radius:7px;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.16)}.home{position:absolute;bottom:9px;left:50%;width:74px;height:4px;margin-left:-37px;border-radius:99px;background:rgba(255,255,255,.22);transform:scaleX(.55)}.beforeafter{display:flex;gap:10px;margin-top:16px}.tag{flex:1;border-radius:16px;padding:14px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:13px;color:var(--muted)}.tag b{display:block;color:var(--text);font-size:24px;margin-top:4px}@media(max-width:900px){.hero{grid-template-columns:1fr}.phone{max-width:360px;margin:0 auto}.grid{grid-template-columns:1fr}.h1{font-size:56px}}
+</style>
+<main>
+  <section class="hero">
+    <div>
+      <div class="pill">✨ reconstructed • expanded • rootless-ready</div>
+      <div class="h1">Trim+</div>
+      <p class="lead">The original Trim made iOS margins smaller. Trim+ makes them yours: presets, smart inset math, Ghost Bar, keyboard compression, live reload, and per-app rules.</p>
+      <div class="beforeafter"><div class="tag">Original controls<b>4</b></div><div class="tag">Trim+ controls<b>20+</b></div><div class="tag">New presets<b>5</b></div></div>
+      <div class="grid">
+        <div class="card"><h3>Smart Insets</h3><p>Replace, only reduce, subtract, or disable safe-area changes per orientation.</p></div>
+        <div class="card"><h3>Ghost Bar</h3><p>Hide the home indicator or leave a tiny translucent trace with animation.</p></div>
+        <div class="card"><h3>Per-App Rules</h3><p>Whitelist or exclude bundle IDs, with wildcard support like <code>com.apple.*</code>.</p></div>
+      </div>
+    </div>
+    <div class="phone"><div class="screen"><div class="island"></div><div class="app"><div class="row"></div><div class="row w"></div><div class="row"></div><div class="row w"></div></div><div class="app"><div class="row w"></div><div class="row"></div></div><div class="keyboard"><div class="keys"></div></div><div class="home"></div></div></div>
+  </section>
+</main>
+<script>
+  document.querySelector('.keys').innerHTML = Array.from({length:30}).map(()=>'<div class="key"></div>').join('')
+</script>
+</html>

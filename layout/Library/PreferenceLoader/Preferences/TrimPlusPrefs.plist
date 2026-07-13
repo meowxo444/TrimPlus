@@ -1,0 +1,10 @@
+{
+  entry = {
+    cell = PSLinkCell;
+    bundle = TrimPlusPrefs;
+    detail = TrimPlusRootListController;
+    icon = Icon.png;
+    label = "Trim+";
+    isController = 1;
+  };
+}

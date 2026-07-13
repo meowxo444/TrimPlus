@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>title</key><string>Trim+</string>
+  <key>items</key>
+  <array>
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Trim+</string>
+      <key>footerText</key><string>Live-tunable safe-area, keyboard, and home-indicator trimming. Presets override individual sliders until you switch back to Custom.</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Enabled</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>enabled</string>
+      <key>default</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>label</key><string>Preset</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>preset</string>
+      <key>default</key><integer>0</integer>
+      <key>validTitles</key><array>
+        <string>Custom</string>
+        <string>Balanced</string>
+        <string>Edge-to-edge</string>
+        <string>Keyboard Zen</string>
+        <string>Ghost Bar</string>
+      </array>
+      <key>validValues</key><array>
+        <integer>0</integer>
+        <integer>1</integer>
+        <integer>2</integer>
+        <integer>3</integer>
+        <integer>4</integer>
+      </array>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Global Safe Area</string>
+      <key>footerText</key><string>Replace is the original Trim behavior. Only Reduce is safer for apps that already use a smaller inset. Subtract cuts the system inset by your configured amount.</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Trim App Bottom Insets</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>applyGlobalPadding</string>
+      <key>default</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>label</key><string>Inset Mode</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>uiInsetMode</string>
+      <key>default</key><integer>0</integer>
+      <key>validTitles</key><array>
+        <string>Replace</string>
+        <string>Only Reduce</string>
+        <string>Subtract</string>
+        <string>Off</string>
+      </array>
+      <key>validValues</key><array>
+        <integer>0</integer>
+        <integer>1</integer>
+        <integer>2</integer>
+        <integer>3</integer>
+      </array>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>label</key><string>Portrait Padding</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>bottomInsetUIPortrait</string>
+      <key>default</key><real>5</real>
+      <key>min</key><real>0</real>
+      <key>max</key><real>50</real>
+      <key>showValue</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>label</key><string>Landscape Padding</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>bottomInsetUILandscape</string>
+      <key>default</key><real>0</real>
+      <key>min</key><real>0</real>
+      <key>max</key><real>50</real>
+      <key>showValue</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Home Indicator</string>
+      <key>footerText</key><string>Ghost Bar lets you keep a faint, scaled-down indicator instead of removing it completely.</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Control Home Bar</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>removeHomebar</string>
+      <key>default</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>label</key><string>Home Bar Opacity</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>homebarAlpha</string>
+      <key>default</key><real>0</real>
+      <key>min</key><real>0</real>
+      <key>max</key><real>1</real>
+      <key>showValue</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>label</key><string>Home Bar Scale</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>homebarScale</string>
+      <key>default</key><real>0.01</real>
+      <key>min</key><real>0.01</real>
+      <key>max</key><real>1</real>
+      <key>showValue</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Animate Changes</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>animateHomebar</string>
+      <key>default</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Keyboard</string>
+      <key>footerText</key><string>Hide Globe/Dication suppresses external globe/dictation key reporting, while keyboard padding controls the bottom inset returned by UIKeyboardImpl.</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Trim Keyboard Padding</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>applyKeyboardPadding</string>
+      <key>default</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Hide Globe/Dictation</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>hideGlobeKey</string>
+      <key>default</key><false/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>label</key><string>Keyboard Inset Mode</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>keyboardInsetMode</string>
+      <key>default</key><integer>0</integer>
+      <key>validTitles</key><array>
+        <string>Replace</string>
+        <string>Only Reduce</string>
+        <string>Subtract</string>
+        <string>Off</string>
+      </array>
+      <key>validValues</key><array>
+        <integer>0</integer>
+        <integer>1</integer>
+        <integer>2</integer>
+        <integer>3</integer>
+      </array>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>label</key><string>Keyboard Portrait</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>bottomInsetKeyboardPortrait</string>
+      <key>default</key><real>25</real>
+      <key>min</key><real>0</real>
+      <key>max</key><real>50</real>
+      <key>showValue</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>label</key><string>Keyboard Landscape</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>bottomInsetKeyboardLandscape</string>
+      <key>default</key><real>12</real>
+      <key>min</key><real>0</real>
+      <key>max</key><real>50</real>
+      <key>showValue</key><true/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Per-App Rules</string>
+      <key>footerText</key><string>Examples: com.apple.springboard, com.apple.MobileSMS, com.apple.*</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Whitelist Mode</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>whitelistMode</string>
+      <key>default</key><false/>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSEditTextCell</string>
+      <key>label</key><string>Included Bundles</string>
+      <key>placeholder</key><string>com.apple.MobileSMS, com.apple.mobilesafari</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>includedBundles</string>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSEditTextCell</string>
+      <key>label</key><string>Excluded Bundles</string>
+      <key>placeholder</key><string>com.apple.Preferences</string>
+      <key>defaults</key><string>cc.igerman.trimprefs</string>
+      <key>key</key><string>excludedBundles</string>
+      <key>PostNotification</key><string>cc.igerman.trimprefs.preferenceschanged</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSButtonCell</string>
+      <key>label</key><string>How Bundle Lists Work</string>
+      <key>action</key><string>showBundleListHelp</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Actions</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSButtonCell</string>
+      <key>label</key><string>Apply Live</string>
+      <key>action</key><string>applyNow</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSButtonCell</string>
+      <key>label</key><string>Reset Trim+ Preferences</string>
+      <key>action</key><string>resetPreferences</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSButtonCell</string>
+      <key>label</key><string>Respring</string>
+      <key>action</key><string>respring</string>
+    </dict>
+  </array>
+</dict>
+</plist>

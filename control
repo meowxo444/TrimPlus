@@ -1,0 +1,10 @@
+Package: cc.igerman.trimplus
+Name: Trim+
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: A more powerful, live-tunable Trim: smart safe-area trimming, keyboard compression, home-indicator control, presets, and per-app rules.
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
+Author: iGerman / reconstructed enhancement by Arena Agent
+Maintainer: iGerman / reconstructed enhancement by Arena Agent
+Icon: file:///Library/PreferenceBundles/TrimPlusPrefs.bundle/Icon@3x.png
